@@ -115,12 +115,11 @@ A chat application built around the Gemini API.
 **Software Developer Intern — MindMatrix.io / CL Infotech Pvt. Ltd.**  
 Bengaluru, India · February 2026 – May 2026
 
-**Project: Namma-Shaale Inventory** — An Android application for school asset auditing.
+**Project: Namma-Shaale Inventory** — frontend-only React application for school asset management.
 
-- Worked on Android application workflows for tracking school assets such as sports equipment, lab equipment, and tablets.
-- Implemented asset condition tracking, health checks, and issue logging to help identify equipment requiring repair.
-- Worked with Kotlin, Android Studio, Room, ViewModel, LiveData, and Navigation Component.
-
+- Built four modules covering asset registration, health checks, issue tracking, and sharing, using reusable React components and client-side routing.
+- Implemented frontend-only CRUD workflows and state management, without a backend or persistent database.
+- Diagnosed and fixed four categories of bugs: counter stuck at zero, incorrect counter increments, UI inconsistencies, and state/data update issues.
 ---
 
 ## 📖 Currently Learning
